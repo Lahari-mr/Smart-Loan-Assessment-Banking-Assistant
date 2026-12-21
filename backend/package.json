@@ -1,0 +1,14 @@
+{
+  "name": "smart-loan-assistant-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API for Smart Loan Assessment & Banking Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
